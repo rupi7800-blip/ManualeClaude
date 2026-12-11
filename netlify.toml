@@ -1,0 +1,15 @@
+# Configurazione di Netlify per Manuale Claude.
+# Next.js viene riconosciuto in automatico: non serve indicare la cartella di pubblicazione.
+[build]
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Intestazioni di sicurezza di base
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
