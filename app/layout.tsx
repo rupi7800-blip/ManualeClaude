@@ -21,7 +21,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header className="testata">
           <a className="marchio" href="/">Manuale Claude</a>
           <nav aria-label="Principale">
-            <a href="/#anteprima">Anteprima</a>
+            <a href="/manuale">Manuale «/»</a>
+            <a href="/guida">Guida</a>
             <a href="/#domande">Domande</a>
           </nav>
         </header>

@@ -38,3 +38,14 @@ details { border-bottom: 1px solid var(--bordo); padding: .75rem 0; }
 summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
 .piede { border-top: 1px solid var(--bordo); padding: 1.25rem 1rem; color: var(--tenue); font-size: .9rem; max-width: 46rem; margin: 0 auto; }
 @media (min-width: 640px) { .schede { grid-template-columns: 1fr 1fr; } h1 { font-size: 2.4rem; } }
+
+.vis{position:absolute;left:-9999px}
+.campo{width:100%;min-height:56px;font:inherit;color:var(--testo);background:var(--scheda);border:3px solid var(--accento);border-radius:20px;padding:12px 16px}
+.tenue{color:var(--tenue)}
+.riga-voce{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.nome{font-weight:800;overflow-wrap:anywhere}
+.nota{font-size:.95rem;color:var(--tenue)}
+.copia{min-height:48px;padding:10px 16px;border-radius:18px;border:2px solid var(--accento);background:transparent;color:var(--testo);font:inherit;cursor:pointer}
+.capitolo table{display:block;overflow-x:auto}
+.capitolo pre{overflow-x:auto;background:var(--scheda);border:1px solid var(--bordo);border-radius:12px;padding:12px}
+.capitolo blockquote{border-left:4px solid var(--accento);margin:1rem 0;padding:.25rem 1rem;background:var(--scheda)}
