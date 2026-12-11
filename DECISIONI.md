@@ -17,3 +17,5 @@
 ## Prese da Claude (11 dicembre 2026)
 - I contenuti arrivano al sito tramite database (Supabase), non come file in cartelle pubbliche né nel repository del codice.
 - Netlify pubblica il ramo indicato dal repository pubblico; le chiavi (Supabase, Stripe) si inseriscono solo nelle variabili d'ambiente di Netlify.
+- Database: tabelle `acquisti`, `eventi_stripe`, `amministratori`, `capitoli`, `voci_manuale`, `capitoli_letti` (vedi `supabase/migrations/0001_iniziale.sql`). Una sola riga «pagato» per email. L'accesso si controlla con l'email verificata del collegamento magico. Provato su un Postgres locale con ruoli che imitano Supabase: anonimo, loggato senza acquisto, rimborsato, pagante e amministratore vedono solo ciò che devono.
+- Il progetto Supabase `sportclubrenese` è del corso di Roberto: non si usa per questo sito.
